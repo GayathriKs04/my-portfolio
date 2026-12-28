@@ -1,0 +1,281 @@
+/* ==========================================================
+   GLOW & GRACE - style.css (basic, easy-to-edit version)
+   Sections:
+   1. Colours (change the whole look here)
+   2. Page basics
+   3. Navbar
+   4. Buttons
+   5. Hero (top banner on home page)
+   6. Page heading and sections
+   7. Cards (services, team, stats)
+   8. Forms
+   9. Footer
+   10. Filter buttons and admin badges
+   ========================================================== */
+
+
+/* ---------- 1. COLOURS ----------
+   Change a value here and it updates everywhere.
+   Example: set --rose to #2a9d8f for a teal theme. */
+:root {
+  --plum: #3b1f3a;       /* dark purple: headings, hero, footer */
+  --rose: #c8416f;       /* main accent: buttons, links, icons */
+  --rose-dark: #a8305a;  /* button colour when you hover */
+  --blush: #fbeef2;      /* light pink backgrounds */
+  --ink: #2a2230;        /* normal text colour */
+  --line: #ecdde3;       /* thin borders */
+}
+
+
+/* ---------- 2. PAGE BASICS ---------- */
+body {
+  font-family: 'DM Sans', sans-serif;  /* body text font */
+  color: var(--ink);
+  background: white;
+  line-height: 1.6;                    /* space between lines */
+}
+
+/* Headings use the fancy serif font */
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  color: var(--plum);
+}
+
+h1 { font-size: 3.5rem; }
+h2 { font-size: 2.4rem; }
+
+a { color: var(--rose); }
+
+/* Outline shown when someone uses the keyboard (Tab key). Keep it. */
+:focus-visible {
+  outline: 3px solid var(--rose);
+  outline-offset: 2px;
+}
+
+
+/* ---------- 3. NAVBAR ---------- */
+.navbar {
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+
+/* "Glow & Grace" logo text */
+.brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.7rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--plum);
+}
+
+/* The word "Grace" inside the logo */
+.brand span {
+  color: var(--rose);
+  font-style: italic;
+}
+
+.nav-link {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+/* Current page link and hover effect */
+.nav-link.active,
+.nav-link:hover {
+  color: var(--rose);
+}
+
+
+/* ---------- 4. BUTTONS ---------- */
+/* Solid pink button */
+.btn-rose {
+  background: var(--rose);
+  color: white;
+  border: none;
+  border-radius: 2px;
+  padding: 10px 25px;
+}
+
+.btn-rose:hover {
+  background: var(--rose-dark);
+  color: white;
+}
+
+/* Button with only an outline */
+.btn-line {
+  border: 2px solid var(--plum);
+  color: var(--plum);
+  border-radius: 2px;
+  padding: 10px 25px;
+}
+
+.btn-line:hover {
+  background: var(--plum);
+  color: white;
+}
+
+
+/* ---------- 5. HERO (home page banner) ---------- */
+.hero {
+  background: var(--plum);
+  color: white;
+  padding: 90px 0;   /* top/bottom space */
+}
+
+.hero h1 { color: white; }
+
+/* The word "you" in the hero title */
+.hero h1 em { color: #f3a6c0; }
+
+.hero p {
+  color: #e6d6e4;
+  max-width: 540px;
+  font-size: 1.1rem;
+}
+
+/* "Most booked" box on the right */
+.hero-panel {
+  background: var(--blush);
+  color: var(--plum);
+  padding: 30px;
+  border-left: 6px solid var(--rose);
+}
+
+/* Each row in the box: name on the left, price on the right */
+.hero-panel li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-panel li:last-child { border-bottom: none; }
+
+
+/* ---------- 6. PAGE HEADING AND SECTIONS ---------- */
+/* Pink strip with the title on inner pages */
+.page-head {
+  background: var(--blush);
+  padding: 50px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Space around every content section */
+section.block { padding: 70px 0; }
+
+/* Add class="bg-blush" to a section for a pink background */
+.bg-blush { background: var(--blush); }
+
+
+/* ---------- 7. CARDS ---------- */
+/* Service card */
+.svc {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 25px;
+  height: 100%;   /* makes all cards in a row the same height */
+}
+
+.svc:hover { border-color: var(--rose); }
+
+/* Icon at the top of a service card */
+.svc i {
+  font-size: 1.8rem;
+  color: var(--rose);
+}
+
+/* Price text, e.g. $40 */
+.price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--plum);
+}
+
+/* Team member card */
+.member {
+  text-align: center;
+  padding: 30px 20px;
+  border: 1px solid var(--line);
+  height: 100%;
+}
+
+/* Round circle with the first letter of the name */
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;          /* 50% makes a circle */
+  background: var(--plum);
+  color: white;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;         /* centres the circle */
+}
+
+/* Big numbers on About page and admin dashboard */
+.stat {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--rose);
+}
+
+
+/* ---------- 8. FORMS ---------- */
+.form-control,
+.form-select {
+  border: 1px solid #d9c8d0;
+  border-radius: 2px;
+  padding: 10px 14px;
+}
+
+/* Pink glow when you click into a field */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 0 3px rgba(200, 65, 111, 0.2);
+}
+
+
+/* ---------- 9. FOOTER ---------- */
+footer {
+  background: var(--plum);
+  color: #d9c6d6;
+  padding: 55px 0 20px;
+}
+
+footer h5 {
+  color: white;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem;
+}
+
+footer a {
+  color: #d9c6d6;
+  text-decoration: none;
+}
+
+footer a:hover { color: white; }
+
+
+/* ---------- 10. FILTER BUTTONS AND ADMIN BADGES ---------- */
+/* Selected category button on the Services page */
+.filter-btn.active {
+  background: var(--plum);
+  color: white;
+}
+
+/* Status labels in the admin table */
+.badge-pending {
+  background: #f6e3a8;   /* yellow */
+  color: #5c4600;
+}
+
+.badge-confirmed {
+  background: #cfe9d4;   /* green */
+  color: #17512a;
+}
