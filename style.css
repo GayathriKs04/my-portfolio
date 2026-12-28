@@ -1,3 +1,4 @@
+
 /* ============ RESET & TOKENS ============ */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -14,7 +15,7 @@
     --text: #f3f6f9;
     --muted: #98a2b1;
     --muted-2: #6f7a89;
-    --font-head: 'Space Grotesk', sans-serif;
+    --font-head: 'Space Grotesk', sans-ser
     --font-body: 'Plus Jakarta Sans', sans-serif;
 }
 
