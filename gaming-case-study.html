@@ -5,77 +5,120 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Gaming Center | UI/UX Case Study</title>
+    <meta name="description" content="Game Center UI/UX case study by Gayathri K S. A gaming discovery and community platform for mobile and web.">
+    <meta name="author" content="Gayathri K S">
 
+    <title>Game Center | UI/UX Case Study - Gayathri K S</title>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <!-- Case Study CSS -->
     <link rel="stylesheet" href="gaming-case-study.css">
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header class="case-nav">
-        <a href="index.html" class="back-link">GAYATHRI / PORTFOLIO</a>
+    <!-- =========================================
+         TOP NAVIGATION
+    ========================================== -->
 
-        <nav>
-            <a href="#overview">OVERVIEW</a>
-            <a href="#problem">PROBLEM</a>
-            <a href="#features">FEATURES</a>
-            <a href="#design">DESIGN</a>
-            <a href="#screens">SCREENS</a>
-        </nav>
+    <header class="bar">
 
-        <span class="nav-date">CASE STUDY · 2026</span>
+        <a href="index.html" style="color:inherit;text-decoration:none;font-weight:800;">
+            GAYATHRI K S <span class="gold">.</span>
+        </a>
+
+        <div class="mono">
+            GAME CENTER · UI/UX CASE STUDY
+        </div>
+
+        <a href="index.html" style="color:var(--soft);text-decoration:none;">
+            Back to portfolio ↗
+        </a>
+
     </header>
 
 
-    <main class="case-container">
+    <!-- =========================================
+         CASE STUDY NAVIGATION
+    ========================================== -->
 
-        <!-- HERO SECTION -->
-        <section class="hero-section" id="overview">
+    <nav class="bar" aria-label="Case study navigation">
+
+        <div class="mono">CASE STUDY · 2026</div>
+
+        <div class="mono" style="display:flex;gap:18px;flex-wrap:wrap;">
+
+            <a href="#hero" style="color:inherit;text-decoration:none;">00</a>
+            <a href="#problem" style="color:inherit;text-decoration:none;">01</a>
+            <a href="#pain-points" style="color:inherit;text-decoration:none;">02</a>
+            <a href="#style-guide" style="color:inherit;text-decoration:none;">03</a>
+            <a href="#discovery" style="color:inherit;text-decoration:none;">04</a>
+            <a href="#engagement" style="color:inherit;text-decoration:none;">05</a>
+            <a href="#learnings" style="color:inherit;text-decoration:none;">06</a>
+
+        </div>
+
+    </nav>
+
+
+    <main class="wrap">
+
+
+        <!-- =========================================
+             00. HERO SECTION
+        ========================================== -->
+
+        <section class="hero" id="hero">
 
             <div class="hero-content">
 
-                <div class="eyebrow">
-                    UI / UX DESIGN PROJECT
-                    <span>•</span>
-                    MOBILE GAMING PLATFORM
-                </div>
+                <span class="label">
+                    00 / MOBILE APP + ADMIN DASHBOARD
+                </span>
 
-                <h1>GAME CENTER</h1>
+                <h1>
+                    GAME<br>
+                    <span class="gold">CENTER</span>
+                </h1>
 
-                <h2>Play. Discover. Download.</h2>
+                <h3 class="big" style="font-size:30px;margin:20px 0;">
+                    Play. Discover. Download.
+                </h3>
 
-                <p>
-                    A gaming discovery and community platform designed to bring
-                    players, games, tournaments and experiences together in
-                    one seamless digital destination.
+                <p class="lead">
+                    A gaming discovery and community platform:
+                    one place to explore games, keep a library,
+                    manage downloads and connect with friends.
                 </p>
 
-                <div class="project-details">
+                <div class="meta">
 
                     <div>
-                        <span>PROJECT TYPE</span>
-                        <strong>Mobile App UI/UX</strong>
+                        <span class="label">ROLE</span>
+                        UI/UX Designer
                     </div>
 
                     <div>
-                        <span>MY ROLE</span>
-                        <strong>UI/UX Designer</strong>
+                        <span class="label">TOOL</span>
+                        Figma
                     </div>
 
                     <div>
-                        <span>FOCUS</span>
-                        <strong>Gaming Experience</strong>
+                        <span class="label">PLATFORM</span>
+                        Android mobile + web admin
                     </div>
 
                     <div>
-                        <span>DELIVERABLE</span>
-                        <strong>Interactive Prototype</strong>
+                        <span class="label">TYPE</span>
+                        Concept project
                     </div>
 
                 </div>
@@ -83,56 +126,155 @@
             </div>
 
 
-            <!-- CSS DEVICE MOCKUP -->
-            <div class="hero-visual">
+            <!-- HERO PHONE MOCKUPS -->
 
-                <div class="device device-back">
-                    <div class="device-screen">
-                        <span class="device-logo">GAME ZONE</span>
-                        <div class="device-icon">G</div>
-                        <div class="device-line"></div>
-                        <div class="device-line short"></div>
-                        <div class="device-button">EXPLORE</div>
+            <div class="phones">
+
+                <!-- LEFT PHONE -->
+
+                <div class="phone left">
+
+                    <div class="mono">10:06 PM</div>
+
+                    <div class="logo">
+                        <span class="material-symbols-outlined">
+                            sports_esports
+                        </span>
                     </div>
+
+                    <h3>GAME CENTER</h3>
+
+                    <p style="font-size:11px;margin-top:12px;">
+                        Your gaming world starts here.
+                    </p>
+
+                    <div class="progress"></div>
+
+                    <div class="mono">
+                        LOADING... 64%
+                    </div>
+
                 </div>
 
-                <div class="device device-front">
-                    <div class="device-top">
-                        <span>9:41</span>
+
+                <!-- MAIN PHONE -->
+
+                <div class="phone main">
+
+                    <div class="row mono">
+                        <span>10:06 PM</span>
                         <span>● ● ●</span>
                     </div>
 
-                    <div class="device-screen-main">
-                        <span class="mini-label">WELCOME BACK</span>
-                        <h3>Player One</h3>
-
-                        <div class="purple-card">
-                            <span>FEATURED GAME</span>
-                            <strong>GAME CENTER</strong>
-                            <small>Discover your next game</small>
-                        </div>
-
-                        <h4>Popular Games</h4>
-
-                        <div class="mini-games">
-                            <div>G</div>
-                            <div>★</div>
-                            <div>⚡</div>
-                        </div>
-
-                        <div class="device-button">EXPLORE GAMES</div>
+                    <div class="logo">
+                        <span class="material-symbols-outlined">
+                            sports_esports
+                        </span>
                     </div>
+
+                    <h3 style="text-align:center;">
+                        GAME CENTER
+                    </h3>
+
+                    <p style="text-align:center;font-size:12px;">
+                        Play. Discover. Download.
+                    </p>
+
+                    <div class="item">
+
+                        <span class="label">FEATURED LAUNCH</span>
+
+                        <img
+                            src="images_case/cyber.png"
+                            alt="Cyberpunk 2088 game artwork"
+                            class="game-art"
+                        >
+
+                        <h3>CYBERPUNK 2088</h3>
+
+                        <p style="font-size:11px;">
+                            Explore the neon-lit city and write your own story.
+                        </p>
+
+                        <div class="btn">Play now</div>
+
+                    </div>
+
+                    <div class="row">
+                        <span class="mono">YOUR LIBRARY</span>
+                        <span class="gold mono">VIEW ALL</span>
+                    </div>
+
+                    <div class="item">
+                        <span class="material-symbols-outlined">
+                            sports_esports
+                        </span>
+                        Fruit Ninja
+                        <span class="green">Continue</span>
+                    </div>
+
+                    <div class="item">
+                        <span class="material-symbols-outlined">
+                            download
+                        </span>
+                        Downloads
+
+                        <div class="progress"></div>
+                    </div>
+
+                    <div class="row mono" style="margin-top:18px;">
+                        <span>HOME</span>
+                        <span>LIBRARY</span>
+                        <span>DOWNLOADS</span>
+                    </div>
+
                 </div>
 
-                <div class="device device-third">
-                    <div class="device-screen">
-                        <span class="mini-label">YOUR LIBRARY</span>
-                        <h3>My Games</h3>
-                        <div class="game-cover">GAME</div>
-                        <div class="device-line"></div>
-                        <div class="device-line short"></div>
-                        <div class="device-button">PLAY NOW</div>
+
+                <!-- RIGHT PHONE -->
+
+                <div class="phone right">
+
+                    <div class="row mono">
+                        <span>10:06 PM</span>
+                        <span>● ●</span>
                     </div>
+
+                    <h3 style="margin-top:24px;">
+                        PLAYER ONE
+                    </h3>
+
+                    <p style="font-size:11px;">
+                        2,230 coins
+                    </p>
+
+                    <div class="item">
+
+                        <span class="label">YOUR NEXT GAME</span>
+
+                        <img
+                            src="images_case/shooter.png"
+                            alt="Shooter game artwork"
+                            class="game-art"
+                        >
+
+                        <h3>YOUR NEXT GAME</h3>
+
+                        <div class="btn">Play now</div>
+
+                    </div>
+
+                    <div class="item">
+                        <h3>YOUR SQUAD</h3>
+                        <p>Nova · Online</p>
+                        <p>Ghost · Online</p>
+                    </div>
+
+                    <div class="item">
+                        <span class="gold">★</span>
+                        Rewards
+                    </div>
+
                 </div>
 
             </div>
@@ -140,499 +282,1381 @@
         </section>
 
 
-        <!-- PROJECT PROBLEM -->
-        <section class="case-section" id="problem">
 
-            <div class="section-label">01 · PROBLEM STATEMENT</div>
+        <!-- =========================================
+             01. PROBLEM STATEMENT
+        ========================================== -->
+
+        <section id="problem">
+
+            <span class="label">01 · PROBLEM STATEMENT</span>
 
             <h2>
-                TO PLAY ONE GAME, YOU MAY<br>
-                NEED FOUR DIFFERENT PLACES.
+                TO PLAY ONE GAME, YOU MAY
+                <span class="gold">NEED FOUR DIFFERENT PLACES.</span>
             </h2>
 
-            <p class="section-description">
-                Gaming experiences are often spread across multiple platforms.
-                Players switch between stores, communities, launchers and
-                libraries just to enjoy their favourite games.
+            <p class="lead">
+                Gamers may switch between platforms to discover games,
+                organise their collections, manage downloads and talk
+                to friends. The experience can feel disconnected.
             </p>
 
-            <div class="problem-flow">
 
-                <div class="flow-card">
-                    <span>PLACE 01</span>
-                    <strong>Discover games</strong>
+            <div class="places">
+
+                <div class="card">
+                    <span class="label">PLACE 01</span>
+                    <h3>Discover games</h3>
                 </div>
 
-                <div class="flow-card">
-                    <span>PLACE 02</span>
-                    <strong>Organize library</strong>
+                <div class="card">
+                    <span class="label">PLACE 02</span>
+                    <h3>Organise a library</h3>
                 </div>
 
-                <div class="flow-card">
-                    <span>PLACE 03</span>
-                    <strong>Manage profiles</strong>
+                <div class="card">
+                    <span class="label">PLACE 03</span>
+                    <h3>Manage downloads</h3>
                 </div>
 
-                <div class="flow-card">
-                    <span>PLACE 04</span>
-                    <strong>Chat with friends</strong>
+                <div class="card">
+                    <span class="label">PLACE 04</span>
+                    <h3>Chat with friends</h3>
                 </div>
 
-                <div class="flow-arrow">→</div>
+                <div class="arrow">→</div>
 
-                <div class="flow-result">
-                    <span>ONE PLATFORM</span>
-                    <strong>GAME CENTER</strong>
+                <div class="card one">
+                    <span class="label" style="color:white;">ONE PLATFORM</span>
+                    <h2 style="font-size:38px;">GAME CENTER</h2>
                 </div>
 
             </div>
 
-            <div class="highlight-banner">
-                Bringing discovery, library, downloads and social play into one
-                connected, easy-to-use experience.
+
+            <div class="question">
+
+                <span class="label">HOW MIGHT WE</span>
+
+                <h3>
+                    Bring discovery, library, downloads and friends
+                    into one organised, easy-to-use experience?
+                </h3>
+
             </div>
 
-            <div class="bullet-grid">
-                <p>✦ Multiple platforms create fragmented experiences.</p>
-                <p>✦ Players struggle to organize their game library.</p>
-                <p>✦ Switching between services interrupts gameplay.</p>
-                <p>✦ Community interaction is spread across platforms.</p>
-            </div>
 
-        </section>
+            <span class="label">UX GOALS</span>
 
+            <div class="grid goals">
 
-        <!-- FEATURES -->
-        <section class="case-section" id="features">
+                <div><b>01</b> Make game discovery straightforward.</div>
 
-            <div class="section-label">02 · DESIGN SOLUTION</div>
+                <div><b>02</b> Keep important sections easy to find.</div>
 
-            <h2>FRICTION IN, FEATURES OUT</h2>
+                <div><b>03</b> Organise a user's games in one library.</div>
 
-            <p class="section-description">
-                Turning common gaming frustrations into simple,
-                connected product experiences.
-            </p>
+                <div><b>04</b> Make download activity understandable.</div>
 
-            <div class="feature-list">
+                <div><b>05</b> Support social interaction between players.</div>
 
-                <article class="feature-row">
-                    <span class="feature-number">01</span>
+                <div><b>06</b> Give administrators clearly organised tools.</div>
 
-                    <div class="feature-problem">
-                        <strong>App-hopping</strong>
-                        <p>Players move between multiple gaming applications.</p>
-                    </div>
-
-                    <div class="feature-solution">
-                        <span>SYSTEM RESPONSE</span>
-                        <strong>Unified platform</strong>
-                        <p>Discover and access games from one destination.</p>
-                    </div>
-
-                    <div class="feature-preview">
-                        <span class="preview-pill">ALL GAMES</span>
-                    </div>
-                </article>
-
-
-                <article class="feature-row">
-                    <span class="feature-number">02</span>
-
-                    <div class="feature-problem">
-                        <strong>Choice overload</strong>
-                        <p>Finding the right game can take too much time.</p>
-                    </div>
-
-                    <div class="feature-solution">
-                        <span>DESIGN RESPONSE</span>
-                        <strong>Personal discovery</strong>
-                        <p>Organized recommendations and categories.</p>
-                    </div>
-
-                    <div class="feature-preview">
-                        <span class="preview-pill">DISCOVER</span>
-                    </div>
-                </article>
-
-
-                <article class="feature-row">
-                    <span class="feature-number">03</span>
-
-                    <div class="feature-problem">
-                        <strong>Disorganized downloads</strong>
-                        <p>Downloaded titles are difficult to manage.</p>
-                    </div>
-
-                    <div class="feature-solution">
-                        <span>DESIGN RESPONSE</span>
-                        <strong>Centralized library</strong>
-                        <p>Keep games organized in one place.</p>
-                    </div>
-
-                    <div class="feature-preview">
-                        <span class="preview-pill">MY LIBRARY</span>
-                    </div>
-                </article>
-
-
-                <article class="feature-row">
-                    <span class="feature-number">04</span>
-
-                    <div class="feature-problem">
-                        <strong>Disconnected social</strong>
-                        <p>Players use separate services to connect.</p>
-                    </div>
-
-                    <div class="feature-solution">
-                        <span>DESIGN RESPONSE</span>
-                        <strong>Connected community</strong>
-                        <p>Bring player interactions closer to gameplay.</p>
-                    </div>
-
-                    <div class="feature-preview">
-                        <span class="preview-pill">COMMUNITY</span>
-                    </div>
-                </article>
-
-
-                <article class="feature-row">
-                    <span class="feature-number">05</span>
-
-                    <div class="feature-problem">
-                        <strong>Little personalization</strong>
-                        <p>Generic interfaces do not reflect player preferences.</p>
-                    </div>
-
-                    <div class="feature-solution">
-                        <span>DESIGN RESPONSE</span>
-                        <strong>Personalized experience</strong>
-                        <p>Make the experience feel relevant to each player.</p>
-                    </div>
-
-                    <div class="feature-preview">
-                        <span class="preview-pill">PROFILE</span>
-                    </div>
-                </article>
+                <div><b>07</b> Keep navigation and account flows consistent.</div>
 
             </div>
 
         </section>
 
 
-        <!-- DESIGN SYSTEM -->
-        <section class="case-section" id="design">
 
-            <div class="section-label">03 · VISUAL DESIGN SYSTEM</div>
+        <!-- =========================================
+             02. PAIN POINTS AND DESIGN RESPONSES
+        ========================================== -->
 
-            <h2>THE LOOK OF THE GAME ROOM</h2>
+        <section id="pain-points">
 
-            <p class="section-description">
-                A dark visual environment with energetic purple accents,
-                designed to create a focused and immersive gaming atmosphere.
-            </p>
+            <span class="label">
+                02 · PAIN POINTS TO DESIGN RESPONSES
+            </span>
+
+            <h2>
+                FRICTION IN, <span class="gold">FEATURES OUT.</span>
+            </h2>
 
 
-            <div class="color-palette">
+            <!-- PAIN POINT 01 -->
 
-                <div class="color-item">
-                    <div class="color-box color-dark"></div>
-                    <strong>Midnight</strong>
-                    <span>#08070D</span>
+            <div class="pain">
+
+                <span class="num">01</span>
+
+                <div>
+                    <h3>App-hopping</h3>
+
+                    <p>
+                        Discovery, library and friends live in separate places.
+                    </p>
                 </div>
 
-                <div class="color-item">
-                    <div class="color-box color-surface"></div>
-                    <strong>Surface</strong>
-                    <span>#171622</span>
+                <div>
+
+                    <span class="label">DESIGN RESPONSE</span>
+
+                    <p>
+                        A single Home hub with search, categories,
+                        continue-playing and a one-tap route to chat.
+                    </p>
+
                 </div>
 
-                <div class="color-item">
-                    <div class="color-box color-purple"></div>
-                    <strong>Primary Purple</strong>
-                    <span>#7045F5</span>
-                </div>
+                <div class="mini">
 
-                <div class="color-item">
-                    <div class="color-box color-lavender"></div>
-                    <strong>Soft Violet</strong>
-                    <span>#A78BFA</span>
-                </div>
+                    <span class="label">PLAYER ONE</span>
 
-                <div class="color-item">
-                    <div class="color-box color-yellow"></div>
-                    <strong>Accent</strong>
-                    <span>#F4CB82</span>
-                </div>
+                    <h3>2,230 Coins</h3>
 
-                <div class="color-item">
-                    <div class="color-box color-white"></div>
-                    <strong>White</strong>
-                    <span>#F5F4F8</span>
+                    <div class="chips">
+                        <span class="on">For you</span>
+                        <span>Action</span>
+                    </div>
+
                 </div>
 
             </div>
 
 
-            <!-- UI COMPONENTS -->
-            <div class="design-components">
+            <!-- PAIN POINT 02 -->
 
-                <div class="component-card welcome-card">
-                    <span class="component-label">WELCOME SCREEN</span>
-                    <h3>Welcome back.</h3>
-                    <p>Your next gaming experience starts here.</p>
+            <div class="pain">
 
-                    <div class="component-stat">
-                        <span>GAMES AVAILABLE</span>
-                        <strong>120+</strong>
+                <span class="num">02</span>
+
+                <div>
+                    <h3>Choice overload</h3>
+
+                    <p>
+                        Large catalogues make it hard to decide what to play.
+                    </p>
+                </div>
+
+                <div>
+
+                    <span class="label">DESIGN RESPONSE</span>
+
+                    <p>
+                        Library categories, featured, new and hot tabs,
+                        and a search screen with recent and popular lists.
+                    </p>
+
+                </div>
+
+                <div class="mini">
+
+                    <span class="label">YOUR NEXT OBSESSION</span>
+
+                    <div class="chips">
+                        <span class="on">Featured</span>
+                        <span>New</span>
+                        <span>Hot</span>
                     </div>
+
+                    <h3>Discover more games</h3>
+
+                </div>
+
+            </div>
+
+
+            <!-- PAIN POINT 03 -->
+
+            <div class="pain">
+
+                <span class="num">03</span>
+
+                <div>
+                    <h3>Opaque downloads</h3>
+
+                    <p>
+                        Progress, size and storage are hard to see.
+                    </p>
+                </div>
+
+                <div>
+
+                    <span class="label">DESIGN RESPONSE</span>
+
+                    <p>
+                        A download queue with progress, speed and storage,
+                        an offline tab and a Wi-Fi-only switch.
+                    </p>
+
+                </div>
+
+                <div class="mini">
+
+                    <span class="label">DOWNLOADS</span>
+
+                    <h3>64% Complete</h3>
+
+                    <div class="progress"></div>
+
+                    <p>12.4 GB available</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PAIN POINT 04 -->
+
+            <div class="pain">
+
+                <span class="num">04</span>
+
+                <div>
+                    <h3>Disconnected social</h3>
+
+                    <p>
+                        Talking to friends means leaving the game app.
+                    </p>
+                </div>
+
+                <div>
+
+                    <span class="label">DESIGN RESPONSE</span>
+
+                    <p>
+                        A squad screen with online friends, message search
+                        and conversations that can share a game card.
+                    </p>
+
+                </div>
+
+                <div class="mini">
+
+                    <span class="label">YOUR SQUAD · ONLINE</span>
+
+                    <div class="chips">
+                        <span class="on">N</span>
+                        <span>G</span>
+                        <span>R</span>
+                        <span>A</span>
+                    </div>
+
+                    <p>4 friends online</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PAIN POINT 05 -->
+
+            <div class="pain">
+
+                <span class="num">05</span>
+
+                <div>
+                    <h3>Little reason to return</h3>
+
+                    <p>
+                        Between games, nothing invites players back.
+                    </p>
+                </div>
+
+                <div>
+
+                    <span class="label">DESIGN RESPONSE</span>
+
+                    <p>
+                        A Rewards tab with a coin balance, a seven-day
+                        check-in and daily quests.
+                    </p>
+
+                </div>
+
+                <div class="mini">
+
+                    <span class="label">YOUR COINS</span>
+
+                    <h2 class="gold" style="font-size:36px;">2,230</h2>
+
+                    <div class="btn">Claim reward</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             03. STYLE GUIDE
+        ========================================== -->
+
+        <section id="style-guide">
+
+            <span class="label">03 · STYLE GUIDE</span>
+
+            <h2>
+                THE LOOK OF THE <span class="gold">GAME ROOM.</span>
+            </h2>
+
+
+            <!-- COLOUR PALETTE -->
+
+            <div class="sub">
+                <span class="label">COLOUR PALETTE</span>
+            </div>
+
+            <div class="grid g3">
+
+                <div class="card swatch">
+
+                    <i style="background:#0C0C16;">#0C0C16</i>
+
+                    <h3>Midnight</h3>
+
+                    <p>App background</p>
+
                 </div>
 
 
-                <div class="component-card">
-                    <span class="component-label">DESIGN ELEMENTS</span>
-                    <h3>Buttons & Controls</h3>
+                <div class="card swatch">
 
-                    <div class="button-samples">
-                        <button class="sample-primary">Explore</button>
-                        <button class="sample-secondary">Continue</button>
-                    </div>
+                    <i style="background:#151522;">#151522</i>
 
-                    <div class="circle-samples">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
+                    <h3>Surface</h3>
+
+                    <p>Cards, inputs, rows</p>
+
                 </div>
 
 
-                <div class="component-card">
-                    <span class="component-label">INPUT COMPONENTS</span>
-                    <h3>Form Elements</h3>
+                <div class="card swatch">
 
-                    <div class="fake-input">Search games...</div>
-                    <div class="fake-input">Enter username</div>
+                    <i style="background:#7B57F6;">#7B57F6</i>
 
-                    <div class="toggle-line">
-                        Notifications
+                    <h3>Pulse Violet</h3>
+
+                    <p>Primary actions, active tab</p>
+
+                </div>
+
+
+                <div class="card swatch">
+
+                    <i style="background:#A58DFF;">#A58DFF</i>
+
+                    <h3>Soft Violet</h3>
+
+                    <p>Links, highlights</p>
+
+                </div>
+
+
+                <div class="card swatch">
+
+                    <i style="background:#F8D088;">#F8D088</i>
+
+                    <h3>Coin Gold</h3>
+
+                    <p>Coins and rewards</p>
+
+                </div>
+
+
+                <div class="card swatch">
+
+                    <i style="background:#F3F1FB;">#F3F1FB</i>
+
+                    <h3>Starlight</h3>
+
+                    <p>Primary text</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- TYPOGRAPHY -->
+
+            <div class="sub">
+                <span class="label">TYPOGRAPHY · INTER</span>
+            </div>
+
+            <div class="card type">
+
+                <div>
+                    <h2 style="font-size:28px;margin:0;">
+                        Welcome back.
+                    </h2>
+
+                    <span class="mono">DISPLAY · 28/34 · BOLD</span>
+                </div>
+
+                <div>
+                    <h3>Jump back in</h3>
+
+                    <span class="mono">TITLE · 20/26 · SEMIBOLD</span>
+                </div>
+
+                <div>
+                    <p style="color:var(--text);">
+                        Your next great game is waiting.
+                    </p>
+
+                    <span class="mono">BODY · 14/20 · REGULAR</span>
+                </div>
+
+                <div>
+                    <p>Ready to play · 4.9 rating</p>
+
+                    <span class="mono">CAPTION · 12/16 · MEDIUM</span>
+                </div>
+
+            </div>
+
+
+            <!-- SPACING AND RADIUS -->
+
+            <div class="sub">
+                <span class="label">SPACING AND RADIUS</span>
+            </div>
+
+            <div class="card">
+
+                <div class="sizes">
+
+                    <div>
+                        <i style="width:8px;height:8px;"></i>
+                        <span>8</span>
+                    </div>
+
+                    <div>
+                        <i style="width:16px;height:16px;"></i>
+                        <span>16</span>
+                    </div>
+
+                    <div>
+                        <i style="width:24px;height:24px;"></i>
+                        <span>24</span>
+                    </div>
+
+                    <div>
+                        <i style="width:32px;height:32px;"></i>
+                        <span>32</span>
+                    </div>
+
+                    <div>
+                        <i style="width:48px;height:48px;"></i>
+                        <span>48</span>
+                    </div>
+
+                </div>
+
+
+                <div class="radius">
+
+                    <div>
+                        <i style="border-radius:12px;"></i>
+                        <p>12 · Inputs</p>
+                    </div>
+
+                    <div>
+                        <i style="border-radius:20px;"></i>
+                        <p>20 · Cards</p>
+                    </div>
+
+                    <div>
+                        <i style="border-radius:50px;"></i>
+                        <p>Pill chips</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- COMPONENTS -->
+
+            <div class="sub">
+                <span class="label">COMPONENTS</span>
+            </div>
+
+            <div class="grid g2">
+
+
+                <!-- BUTTONS -->
+
+                <div class="card">
+
+                    <span class="label">BUTTONS</span>
+
+                    <div class="btn">Log in</div>
+
+                    <div class="btn ghost">
+                        Continue with Google
+                    </div>
+
+                    <p style="margin-top:14px;">
+                        Forgot password?
+                    </p>
+
+                </div>
+
+
+                <!-- INPUTS -->
+
+                <div class="card">
+
+                    <span class="label">INPUTS</span>
+
+                    <label>Email or phone number</label>
+
+                    <div class="input">
+                        Enter your email
+                    </div>
+
+                    <label>Password</label>
+
+                    <div class="input">
+                        Enter your password
+                    </div>
+
+                </div>
+
+
+                <!-- CHIPS AND TOGGLE -->
+
+                <div class="card">
+
+                    <span class="label">CHIPS AND TOGGLE</span>
+
+                    <div class="chips">
+                        <span class="on">For you</span>
+                        <span>Action</span>
+                        <span>Puzzle</span>
+                    </div>
+
+                    <div class="row">
+                        <span>Download over Wi-Fi only</span>
                         <span class="toggle"></span>
                     </div>
+
+                </div>
+
+
+                <!-- DOWNLOAD PROGRESS -->
+
+                <div class="card">
+
+                    <span class="label">DOWNLOAD PROGRESS</span>
+
+                    <h3>64% · 92.9 / 145.1 MB</h3>
+
+                    <div class="progress"></div>
+
+                    <p>Downloading game files...</p>
+
                 </div>
 
             </div>
 
 
-            <div class="navigation-preview">
-                <span>⌂ HOME</span>
-                <span>▣ LIBRARY</span>
-                <span>◉ DISCOVER</span>
-                <span>♧ COMMUNITY</span>
-                <span>♙ PROFILE</span>
+            <!-- BOTTOM NAVIGATION -->
+
+            <div class="sub">
+                <span class="label">
+                    BOTTOM NAVIGATION · FIVE TABS
+                </span>
+            </div>
+
+            <div class="card grid g5" style="text-align:center;">
+
+                <div>
+                    <span class="material-symbols-outlined">home</span>
+                    <p>Home</p>
+                </div>
+
+                <div>
+                    <span class="material-symbols-outlined">grid_view</span>
+                    <p>Library</p>
+                </div>
+
+                <div>
+                    <span class="material-symbols-outlined">download</span>
+                    <p>Downloads</p>
+                </div>
+
+                <div>
+                    <span class="material-symbols-outlined">redeem</span>
+                    <p>Rewards</p>
+                </div>
+
+                <div>
+                    <span class="material-symbols-outlined">person</span>
+                    <p>Profile</p>
+                </div>
+
             </div>
 
         </section>
 
 
-        <!-- GAME DISCOVERY -->
-        <section class="case-section" id="screens">
 
-            <div class="section-label">04 · GAME DISCOVERY EXPERIENCE</div>
+        <!-- =========================================
+             04. DISCOVERY AND LIBRARY
+        ========================================== -->
 
-            <h2>FIND YOUR NEXT OBSESSION</h2>
+        <section id="discovery">
 
-            <p class="section-description">
-                A curated discovery experience that helps players explore
-                different genres, discover new titles and find their next game.
+            <span class="label">
+                04 · FINAL SCREENS · DISCOVERY AND LIBRARY
+            </span>
+
+            <h2>
+                FIND YOUR NEXT <span class="gold">OBSESSION.</span>
+            </h2>
+
+            <p class="lead">
+                Home, search, library, game detail and favourites
+                share one card language, so moving from browsing
+                to playing takes a tap or two.
             </p>
 
 
-            <div class="discovery-grid">
+            <div class="grid g3">
 
-                <article class="discovery-card">
-                    <div class="game-art game-art-one">
-                        <span>FEATURED</span>
-                        <strong>GAME<br>ZONE</strong>
+
+                <!-- HOME -->
+
+                <figure>
+
+                    <div class="screen">
+
+                        <div class="row mono">
+                            <span>10:06 PM</span>
+                            <span>2,230</span>
+                        </div>
+
+                        <h3 style="margin-top:20px;">
+                            Player one
+                        </h3>
+
+                        <div class="chips">
+                            <span class="on">For you</span>
+                            <span>Action</span>
+                        </div>
+
+                        <div class="item">
+
+                            <span class="label">FEATURED LAUNCH</span>
+
+                            <img
+                                src="images_case/cyber.png"
+                                alt="Cyberpunk 2088 featured game"
+                                class="game-art"
+                                loading="lazy"
+                            >
+
+                            <h3>CYBERPUNK 2088</h3>
+
+                            <div class="btn">Play now</div>
+
+                        </div>
+
+                        <div class="item">
+
+                            <img
+                                src="images_case/fruit.png"
+                                alt="Fruit Ninja game"
+                                class="game-art"
+                                loading="lazy"
+                            >
+
+                            <h3>Fruit Ninja</h3>
+
+                            <p>Continue playing</p>
+
+                        </div>
+
                     </div>
 
-                    <span class="component-label">01 · FEATURED</span>
-                    <h3>Featured Games</h3>
-                    <p>Highlighting popular and trending titles.</p>
-                    <button class="sample-primary">Explore</button>
-                </article>
+                    <figcaption>
+                        <b>HOME</b>
+                        Jump back in, featured launch, for-you chips.
+                    </figcaption>
+
+                </figure>
 
 
-                <article class="discovery-card">
-                    <div class="game-art game-art-two">
-                        <span>COLLECTION</span>
-                        <strong>YOUR<br>GAMES</strong>
+
+                <!-- SEARCH -->
+
+                <figure>
+
+                    <div class="screen">
+
+                        <div class="mono">10:06 PM</div>
+
+                        <h3 style="margin-top:20px;">
+                            Find your next game
+                        </h3>
+
+                        <div class="input">
+                            Search for games
+                        </div>
+
+                        <span class="label">RECENT SEARCHES</span>
+
+                        <div class="item">
+                            Fruit Ninja
+                        </div>
+
+                        <div class="item">
+                            Tile Master
+                        </div>
+
+                        <span class="label">POPULAR RIGHT NOW</span>
+
+                        <div class="item">
+
+                            <img
+                                src="images_case/shooter.png"
+                                alt="Shooter game artwork"
+                                class="game-art"
+                                loading="lazy"
+                            >
+
+                            <h3>Free Fire</h3>
+
+                        </div>
+
                     </div>
 
-                    <span class="component-label">02 · LIBRARY</span>
-                    <h3>Personal Library</h3>
-                    <p>Organize and access your saved games.</p>
-                </article>
+                    <figcaption>
+                        <b>SEARCH</b>
+                        Recent searches and popular right now.
+                    </figcaption>
+
+                </figure>
 
 
-                <article class="discovery-card">
-                    <div class="game-art game-art-three">
-                        <span>DISCOVER</span>
-                        <strong>NEW<br>WORLDS</strong>
+
+                <!-- LIBRARY -->
+
+                <figure>
+
+                    <div class="screen">
+
+                        <div class="mono">10:06 PM</div>
+
+                        <h3 style="margin-top:20px;">
+                            Your next obsession.
+                        </h3>
+
+                        <div class="chips">
+                            <span class="on">Featured</span>
+                            <span>New</span>
+                            <span>Hot</span>
+                        </div>
+
+                        <img
+                            src="images_case/blocks.png"
+                            alt="Blocks game artwork"
+                            class="game-art"
+                            loading="lazy"
+                        >
+
+                        <div class="grid g2">
+
+                            <div class="item">Shooting</div>
+
+                            <div class="item">Sports</div>
+
+                            <div class="item">Simulation</div>
+
+                            <div class="item">Strategy</div>
+
+                        </div>
+
                     </div>
 
-                    <span class="component-label">03 · DISCOVERY</span>
-                    <h3>Game Categories</h3>
-                    <p>Explore games based on interests and genres.</p>
-                </article>
+                    <figcaption>
+                        <b>LIBRARY</b>
+                        Featured, new and hot, plus category tiles.
+                    </figcaption>
+
+                </figure>
 
 
-                <article class="discovery-card">
-                    <div class="game-art game-art-four">
-                        <span>POPULAR</span>
-                        <strong>PLAY<br>MORE</strong>
+
+                <!-- GAME DETAIL -->
+
+                <figure>
+
+                    <div class="screen">
+
+                        <div class="mono">GAME DETAIL</div>
+
+                        <img
+                            src="images_case/cyber.png"
+                            alt="Cyberpunk 2088 game detail artwork"
+                            class="game-art"
+                            loading="lazy"
+                        >
+
+                        <h3>CYBERPUNK 2088</h3>
+
+                        <div class="chips">
+                            <span class="gold">★ 4.9</span>
+                            <span>3.2 GB</span>
+                            <span>Offline</span>
+                        </div>
+
+                        <p>
+                            Step into a neon-lit city and write your own story.
+                        </p>
+
+                        <div class="btn">Play now</div>
+
                     </div>
 
-                    <span class="component-label">04 · TRENDING</span>
-                    <h3>Trending Titles</h3>
-                    <p>Discover what's popular in the gaming world.</p>
-                    <button class="sample-primary">Explore</button>
-                </article>
+                    <figcaption>
+                        <b>GAME DETAIL</b>
+                        Rating, size and play mode, then Play now.
+                    </figcaption>
+
+                </figure>
 
 
-                <article class="discovery-card">
-                    <div class="game-art game-art-five">
-                        <span>COMMUNITY</span>
-                        <strong>PLAY<br>TOGETHER</strong>
+
+                <!-- MY FAVOURITES -->
+
+                <figure>
+
+                    <div class="screen">
+
+                        <div class="mono">10:06 PM</div>
+
+                        <h3 style="margin-top:20px;">
+                            My favourites
+                        </h3>
+
+                        <div class="grid g2">
+
+                            <div class="item">
+
+                                <img
+                                    src="images_case/fruit.png"
+                                    alt="Fruit Ninja favourite game"
+                                    class="game-art"
+                                    loading="lazy"
+                                >
+
+                                <p>Fruit Ninja</p>
+
+                            </div>
+
+                            <div class="item">
+
+                                <img
+                                    src="images_case/blocks.png"
+                                    alt="Blocks favourite game"
+                                    class="game-art"
+                                    loading="lazy"
+                                >
+
+                                <p>Blocks</p>
+
+                            </div>
+
+                            <div class="item">
+
+                                <img
+                                    src="images_case/shooter.png"
+                                    alt="Shooter favourite game"
+                                    class="game-art"
+                                    loading="lazy"
+                                >
+
+                                <p>Shooter</p>
+
+                            </div>
+
+                            <div class="item">
+
+                                <img
+                                    src="images_case/cyber.png"
+                                    alt="Cyberpunk favourite game"
+                                    class="game-art"
+                                    loading="lazy"
+                                >
+
+                                <p>Cyberpunk</p>
+
+                            </div>
+
+                        </div>
+
                     </div>
 
-                    <span class="component-label">05 · COMMUNITY</span>
-                    <h3>Player Community</h3>
-                    <p>Explore connected gaming experiences.</p>
-                </article>
+                    <figcaption>
+                        <b>MY FAVOURITES</b>
+                        Saved games in a two-column grid.
+                    </figcaption>
+
+                </figure>
 
             </div>
 
         </section>
 
 
-        <!-- COMMUNITY -->
-        <section class="case-section">
 
-            <div class="section-label">05 · PLAYER EXPERIENCE</div>
+        <!-- =========================================
+             05. DOWNLOADS, SOCIAL, REWARDS, PROFILE
+        ========================================== -->
 
-            <h2>PLAY, CONNECT, RETURN</h2>
+        <section id="engagement">
 
-            <p class="section-description">
-                The experience goes beyond discovering games. It creates
-                opportunities for players to stay connected and engaged.
+            <span class="label">
+                05 · FINAL SCREENS · DOWNLOADS, SOCIAL, REWARDS, PROFILE
+            </span>
+
+            <h2>
+                PLAY, CONNECT, <span class="gold">RETURN.</span>
+            </h2>
+
+            <p class="lead">
+                The screens that keep players inside the app:
+                clear download status, a squad to talk to,
+                and small rewards that bring them back.
             </p>
 
 
-            <div class="community-grid">
-
-                <article class="community-card">
-                    <span>01</span>
-                    <h3>Quick Access</h3>
-                    <p>Navigate important gaming destinations with ease.</p>
-                </article>
-
-                <article class="community-card">
-                    <span>02</span>
-                    <h3>Discoveries</h3>
-                    <p>Explore different titles and gaming categories.</p>
-                </article>
-
-                <article class="community-card">
-                    <span>03</span>
-                    <h3>Offline Library</h3>
-                    <p>Keep your collection organized and accessible.</p>
-                </article>
-
-                <article class="community-card">
-                    <span>04</span>
-                    <h3>Competition</h3>
-                    <p>Explore competitive gaming experiences.</p>
-                </article>
-
-                <article class="community-card">
-                    <span>05</span>
-                    <h3>Progress</h3>
-                    <p>Keep track of your gaming activity and progress.</p>
-                </article>
-
-                <article class="community-card">
-                    <span>06</span>
-                    <h3>Personal Profile</h3>
-                    <p>Bring player preferences and identity together.</p>
-                </article>
-
-            </div>
-
-        </section>
+            <div class="grid g3">
 
 
-        <!-- LEARNINGS -->
-        <section class="case-section">
+                <!-- DOWNLOADS -->
 
-            <div class="section-label">06 · REFLECTION</div>
+                <figure>
 
-            <h2>WHAT THIS PROJECT TAUGHT ME</h2>
+                    <div class="screen">
 
-            <div class="learning-grid">
+                        <div class="row">
+                            <h3>Downloads</h3>
 
-                <article class="learning-card">
-                    <span>01</span>
-                    <h3>Organization over abundance</h3>
-                    <p>
-                        A large number of features is not enough.
-                        The experience needs a clear structure that
-                        makes every feature easy to discover.
-                    </p>
-                </article>
+                            <span class="material-symbols-outlined">
+                                download
+                            </span>
+                        </div>
 
-                <article class="learning-card">
-                    <span>02</span>
-                    <h3>Dark UI needs discipline</h3>
-                    <p>
-                        Dark interfaces require careful contrast,
-                        spacing and hierarchy to maintain readability.
-                    </p>
-                </article>
+                        <div class="item">
 
-                <article class="learning-card">
-                    <span>03</span>
-                    <h3>Status is a feature</h3>
-                    <p>
-                        Clear feedback, progress indicators and
-                        meaningful states help users understand
-                        what is happening.
-                    </p>
-                </article>
+                            <img
+                                src="images_case/blocks.png"
+                                alt="Tile Master game artwork"
+                                class="game-art"
+                                loading="lazy"
+                            >
 
-            </div>
+                            <h3>Tile Master</h3>
 
+                            <p>Downloading · 64%</p>
 
-            <div class="reflection-grid">
+                            <div class="progress"></div>
 
-                <div class="reflection-card">
-                    <span class="component-label">KEY TAKEAWAYS</span>
-                    <h3>Design Principles</h3>
-                    <div class="tag-list">
-                        <span>Visual Hierarchy</span>
-                        <span>Consistency</span>
-                        <span>Accessibility</span>
-                        <span>Clear Navigation</span>
-                        <span>Interaction Design</span>
+                        </div>
+
+                        <div class="item">
+                            <h3>Storage</h3>
+                            <p>12.4 GB available</p>
+                        </div>
+
                     </div>
+
+                    <figcaption>
+                        <b>01 · DOWNLOADS</b>
+                        Progress, speed, queue and device storage.
+                    </figcaption>
+
+                </figure>
+
+
+
+                <!-- OFFLINE -->
+
+                <figure>
+
+                    <div class="screen">
+
+                        <div class="row">
+                            <h3>Offline</h3>
+
+                            <span class="material-symbols-outlined">
+                                wifi_off
+                            </span>
+                        </div>
+
+                        <p>No Wi-Fi? No problem.</p>
+
+                        <div class="item">
+
+                            <img
+                                src="images_case/blocks.png"
+                                alt="Tile Master offline game"
+                                class="game-art"
+                                loading="lazy"
+                            >
+
+                            <h3>Tile Master</h3>
+
+                            <p>64% downloaded</p>
+
+                            <div class="progress"></div>
+
+                        </div>
+
+                        <div class="item">
+
+                            <img
+                                src="images_case/fruit.png"
+                                alt="Fruit Ninja offline game"
+                                class="game-art"
+                                loading="lazy"
+                            >
+
+                            <h3>Fruit Ninja</h3>
+
+                            <div class="btn ghost">Install</div>
+
+                        </div>
+
+                    </div>
+
+                    <figcaption>
+                        <b>02 · OFFLINE</b>
+                        Install once, play anywhere without Wi-Fi.
+                    </figcaption>
+
+                </figure>
+
+
+
+                <!-- SQUAD -->
+
+                <figure>
+
+                    <div class="screen">
+
+                        <div class="row">
+
+                            <h3>Your squad</h3>
+
+                            <span class="green">Online now</span>
+
+                        </div>
+
+                        <div class="item">
+                            <span class="green">●</span> Nova
+                            <p>Available to play</p>
+                        </div>
+
+                        <div class="item">
+                            <span class="green">●</span> Ghost
+                            <p>Available to play</p>
+                        </div>
+
+                        <div class="item">
+                            <span class="green">●</span> Raven
+                            <p>Available to play</p>
+                        </div>
+
+                    </div>
+
+                    <figcaption>
+                        <b>03 · YOUR SQUAD</b>
+                        Online friends, search and message list.
+                    </figcaption>
+
+                </figure>
+
+
+
+                <!-- CONVERSATION -->
+
+                <figure>
+
+                    <div class="screen">
+
+                        <h3>Conversation</h3>
+
+                        <div class="item">
+                            <p>Nova</p>
+                            Hey! Ready?
+                        </div>
+
+                        <div class="item" style="text-align:right;">
+                            <p>You</p>
+                            Always.
+                        </div>
+
+                        <div class="item">
+
+                            <img
+                                src="images_case/cyber.png"
+                                alt="Shared Cyberpunk game card"
+                                class="game-art"
+                                loading="lazy"
+                            >
+
+                            <h3>CYBERPUNK 2088</h3>
+
+                            <p>Let's play together!</p>
+
+                        </div>
+
+                        <div class="input">
+                            Write a message...
+                        </div>
+
+                    </div>
+
+                    <figcaption>
+                        <b>04 · CONVERSATION</b>
+                        Chat with a shareable game card.
+                    </figcaption>
+
+                </figure>
+
+
+
+                <!-- REWARDS -->
+
+                <figure>
+
+                    <div class="screen">
+
+                        <h3>Play more.</h3>
+
+                        <span class="label">YOUR COINS</span>
+
+                        <h2 class="gold" style="font-size:54px;">
+                            2,230
+                        </h2>
+
+                        <div class="item">
+
+                            <span class="material-symbols-outlined gold">
+                                redeem
+                            </span>
+
+                            <p>Daily check-in</p>
+
+                            <p class="green">+50 coins</p>
+
+                        </div>
+
+                        <div class="btn">
+                            Claim 50 coins
+                        </div>
+
+                    </div>
+
+                    <figcaption>
+                        <b>05 · REWARDS</b>
+                        Coins, seven-day check-in and daily quests.
+                    </figcaption>
+
+                </figure>
+
+
+
+                <!-- PROFILE -->
+
+                <figure>
+
+                    <div class="screen">
+
+                        <div class="row">
+
+                            <h3>Profile</h3>
+
+                            <span class="material-symbols-outlined">
+                                person
+                            </span>
+
+                        </div>
+
+                        <div class="logo">
+
+                            <span class="material-symbols-outlined">
+                                person
+                            </span>
+
+                        </div>
+
+                        <h3 style="text-align:center;">
+                            Alex Carter
+                        </h3>
+
+                        <div class="item">
+                            <span class="gold">2,230 Coins</span>
+                        </div>
+
+                        <div class="item">Account settings</div>
+
+                        <div class="item">Preferences</div>
+
+                        <div class="item">Support</div>
+
+                        <div class="btn ghost">Log out</div>
+
+                    </div>
+
+                    <figcaption>
+                        <b>06 · PROFILE</b>
+                        Account, preferences, support and log out.
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             06. LEARNINGS AND NEXT STEPS
+        ========================================== -->
+
+        <section id="learnings">
+
+            <span class="label">
+                06 · LEARNINGS AND NEXT STEPS
+            </span>
+
+            <h2>
+                WHAT THIS PROJECT <span class="gold">TAUGHT ME.</span>
+            </h2>
+
+
+            <!-- LEARNINGS -->
+
+            <div class="grid g3">
+
+
+                <div class="card">
+
+                    <span class="num">01</span>
+
+                    <h3 style="margin:20px 0;">
+                        One system, two audiences
+                    </h3>
+
+                    <p>
+                        Designing a player app and an admin dashboard
+                        side by side forced shared rules for colour,
+                        type and components.
+                    </p>
+
                 </div>
 
-                <div class="reflection-card">
-                    <span class="component-label">NEXT STEPS</span>
-                    <h3>Future Improvements</h3>
+
+                <div class="card">
+
+                    <span class="num">02</span>
+
+                    <h3 style="margin:20px 0;">
+                        Dark UI needs discipline
+                    </h3>
+
                     <p>
-                        Further usability testing, improved personalization,
-                        accessibility refinements and deeper player
-                        community experiences.
+                        Layered near-black surfaces, one violet accent
+                        and gold reserved for rewards kept hierarchy readable.
                     </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <span class="num">03</span>
+
+                    <h3 style="margin:20px 0;">
+                        Status is a feature
+                    </h3>
+
+                    <p>
+                        Queue, storage and progress states make
+                        download behaviour feel trustworthy.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- DELIVERABLES AND NEXT STEPS -->
+
+            <div class="grid g2" style="margin-top:24px;">
+
+
+                <div class="card">
+
+                    <span class="label">DELIVERABLES</span>
+
+                    <ul style="padding-left:20px;margin-top:16px;line-height:2.1;">
+
+                        <li>Mobile UI screens</li>
+
+                        <li>Onboarding and auth flow</li>
+
+                        <li>Discovery and category browsing</li>
+
+                        <li>Library and download queue</li>
+
+                        <li>Friends and chat</li>
+
+                        <li>Profile and settings</li>
+
+                        <li>Web admin dashboard</li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="card">
+
+                    <span class="label">NEXT STEPS</span>
+
+                    <ul style="padding-left:20px;margin-top:16px;line-height:2.1;">
+
+                        <li>
+                            Usability-test the five main tasks with real players.
+                        </li>
+
+                        <li>
+                            Validate research assumptions through interviews.
+                        </li>
+
+                        <li>
+                            Run an accessibility pass: contrast, tap targets, text size.
+                        </li>
+
+                        <li>
+                            Add motion for downloads and rewards.
+                        </li>
+
+                    </ul>
+
                 </div>
 
             </div>
@@ -640,38 +1664,64 @@
         </section>
 
 
-        <!-- THANK YOU -->
-        <section class="thank-you">
 
-            <span class="section-label">END OF CASE STUDY</span>
+        <!-- =========================================
+             THANK YOU
+        ========================================== -->
 
-            <h2>THANK YOU</h2>
+        <section class="thanks">
+
+            <span class="label">ROLL CREDITS</span>
+
+            <h2>
+                THANK <span class="gold">YOU.</span>
+            </h2>
 
             <p>
-                Designed by <strong>GAYATHRI K S</strong> · UI/UX Designer
+                Designed by GAYATHRI K S · UI/UX Designer
             </p>
 
-            <div class="thank-you-links">
-                <a href="index.html#works" class="sample-primary">
-                    Back to Portfolio
+            <div class="chips">
+
+                <span>UI/UX Design</span>
+
+                <span>Mobile App</span>
+
+                <span>Game Center</span>
+
+            </div>
+
+            <div style="margin-top:36px;">
+
+                <a href="index.html" class="btn">
+                    ← Back to Portfolio
                 </a>
 
-                <a href="index.html#contact" class="sample-secondary">
-                    Get in Touch
-                </a>
             </div>
 
         </section>
+
 
     </main>
 
 
-    <!-- FOOTER -->
-    <footer class="case-footer">
-        <a href="index.html">GAYATHRI K S</a>
-        <span>GAMING CENTER · UI/UX CASE STUDY</span>
-        <span>2026</span>
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="bar end">
+
+        <span class="mono">GAME CENTER</span>
+
+        <span class="mono">END · 2026</span>
+
+        <a href="#hero" style="color:var(--soft);text-decoration:none;">
+            Back to top ↑
+        </a>
+
     </footer>
+
 
 </body>
 </html>

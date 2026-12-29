@@ -1,1154 +1,1116 @@
 
-/* =========================================
-   GAMING CENTER - UI/UX CASE STUDY
-   GAYATHRI K S
-========================================= */
+/* =========================================================
+   GAME CENTER — UI/UX CASE STUDY
+   Designed by GAYATHRI K S
+   Complete responsive stylesheet
+========================================================= */
+
+
+/* 01. COLOUR SYSTEM */
 
 :root {
-    --bg: #08070d;
-    --surface: #15141f;
-    --surface-light: #1c1a29;
-    --purple: #7045f5;
-    --purple-light: #a78bfa;
-    --yellow: #f4cb82;
-    --white: #f5f4f8;
-    --muted: #92909f;
-    --border: rgba(255,255,255,0.09);
+    --bg: #07060c;
+    --card: #151522;
+    --dark: #0c0c16;
+    --line: #27263a;
+
+    --violet: #643bdc;
+    --bright: #7b57f6;
+    --soft: #a58dff;
+
+    --gold: #f8d088;
+    --green: #35d6a0;
+
+    --text: #f3f1fb;
+    --muted: #a3a0b4;
+
+    --font-body: 'Manrope', sans-serif;
+    --font-display: 'Bebas Neue', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
 }
 
+
+/* 02. RESET */
+
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 25px;
 }
 
 body {
     background: var(--bg);
-    color: var(--white);
-    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.7;
     overflow-x: hidden;
 }
 
 a {
-    text-decoration: none;
     color: inherit;
 }
 
-button {
-    font-family: inherit;
-    cursor: pointer;
-    border: none;
+img {
+    display: block;
+    max-width: 100%;
 }
 
-.case-container {
-    width: min(1180px, 90%);
-    margin: auto;
-}
-
-/* =========================================
-   NAVIGATION
-========================================= */
-
-.case-nav {
-    height: 64px;
-    padding: 0 5%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-bottom: 1px solid var(--border);
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(8,7,13,0.94);
-    backdrop-filter: blur(15px);
-}
-
-.back-link,
-.nav-date,
-.case-nav nav a {
-    font-family: 'DM Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 1px;
-    color: var(--muted);
-}
-
-.back-link {
-    color: var(--white);
-}
-
-.case-nav nav {
-    display: flex;
-    gap: 25px;
-}
-
-.case-nav nav a {
-    transition: 0.3s;
-}
-
-.case-nav nav a:hover,
-.back-link:hover {
-    color: var(--purple-light);
-}
-
-/* =========================================
-   HERO
-========================================= */
-
-.hero-section {
-    min-height: 570px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 35px;
-    padding: 90px 0;
-    border-bottom: 1px solid var(--border);
-}
-
-.eyebrow,
-.section-label {
-    font-family: 'DM Mono', monospace;
-    color: var(--purple-light);
-    font-size: 10px;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-}
-
-.eyebrow span {
-    color: var(--yellow);
-    margin: 0 6px;
-}
-
-.hero-content h1 {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-size: clamp(60px, 8vw, 100px);
-    line-height: 0.95;
-    font-weight: 800;
-    letter-spacing: -2px;
-    margin: 18px 0;
-}
-
-.hero-content h2 {
-    color: var(--yellow);
-    font-size: 17px;
-    font-weight: 500;
-    margin-bottom: 20px;
-}
-
-.hero-content > p {
-    color: var(--muted);
-    max-width: 480px;
-    line-height: 1.9;
-    font-size: 14px;
-}
-
-.project-details {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    margin-top: 45px;
-    max-width: 450px;
-}
-
-.project-details div {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.project-details span {
-    font-family: 'DM Mono', monospace;
-    font-size: 9px;
-    color: var(--muted);
-    letter-spacing: 1px;
-}
-
-.project-details strong {
-    font-size: 12px;
-    font-weight: 500;
-}
-
-/* =========================================
-   DEVICE MOCKUPS
-========================================= */
-
-.hero-visual {
-    height: 410px;
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    perspective: 1000px;
-}
-
-.device {
-    position: absolute;
-    width: 175px;
-    height: 340px;
-    border: 1px solid #454052;
-    border-radius: 23px;
-    background: #12111b;
-    padding: 9px;
-    box-shadow: 0 30px 80px rgba(0,0,0,0.5);
-}
-
-.device-back {
-    transform: rotate(-9deg) translate(-105px, 15px);
-}
-
-.device-third {
-    transform: rotate(9deg) translate(105px, 15px);
-}
-
-.device-front {
-    z-index: 3;
-    transform: translateY(-8px);
-    background: #171522;
-    border-color: #5c4b92;
-    box-shadow: 0 25px 70px rgba(112,69,245,0.15);
-}
-
-.device-screen {
-    background: linear-gradient(160deg, #20183b, #0c0b13);
-    border-radius: 15px;
-    height: 100%;
-    padding: 20px 12px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 15px;
-}
-
-.device-logo {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-size: 23px;
-    font-weight: 700;
-}
-
-.device-icon {
-    height: 80px;
-    display: grid;
-    place-items: center;
-    font-size: 30px;
+::selection {
+    background: var(--bright);
     color: white;
-    background: var(--purple);
-    border-radius: 16px;
 }
 
-.device-line {
-    height: 7px;
-    border-radius: 20px;
-    background: #373344;
+
+/* 03. TYPOGRAPHY */
+
+h1,
+h2,
+h3.big {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0.5px;
 }
 
-.device-line.short {
-    width: 60%;
+h1 {
+    font-size: clamp(64px, 8vw, 104px);
+    line-height: 0.98;
 }
 
-.device-button {
-    text-align: center;
-    padding: 10px 5px;
-    background: var(--purple);
-    border-radius: 20px;
-    font-size: 8px;
+h2 {
+    font-size: clamp(42px, 5.2vw, 66px);
+    line-height: 1.05;
+    margin: 8px 0 22px;
+}
+
+h3 {
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+p {
+    color: var(--muted);
+}
+
+.label,
+.mono {
+    font-family: var(--font-mono);
+    font-size: 11px;
     font-weight: 700;
+    line-height: 1.7;
+    letter-spacing: 1.8px;
 }
 
-.device-top {
+.label {
+    color: var(--soft);
+    display: block;
+}
+
+.mono {
+    color: var(--muted);
+}
+
+.gold {
+    color: var(--gold);
+}
+
+.green {
+    color: var(--green);
+}
+
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+
+/* 04. MAIN CONTAINER */
+
+.wrap {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+section {
+    padding: 96px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.lead {
+    max-width: 660px;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 34px;
+}
+
+
+/* 05. TOP NAVIGATION AND FOOTER */
+
+.bar {
+    min-height: 58px;
     display: flex;
     justify-content: space-between;
-    font-size: 8px;
-    padding: 7px;
-}
-
-.device-screen-main {
-    padding: 10px;
-}
-
-.mini-label {
-    font-size: 7px;
-    color: var(--purple-light);
-    font-family: 'DM Mono', monospace;
-}
-
-.device-screen-main h3 {
-    font-size: 16px;
-    margin: 7px 0 15px;
-}
-
-.purple-card {
-    height: 105px;
-    border-radius: 12px;
-    padding: 12px;
-    display: flex;
-    flex-direction: column;
-    justify-content: end;
-    gap: 7px;
-    background: linear-gradient(140deg, #6d42ed, #25134e);
-}
-
-.purple-card span {
-    font-size: 7px;
-}
-
-.purple-card strong {
-    font-size: 13px;
-}
-
-.purple-card small {
-    font-size: 7px;
-}
-
-.device-screen-main h4 {
-    font-size: 10px;
-    margin: 15px 0;
-}
-
-.mini-games {
-    display: flex;
-    gap: 8px;
-    margin-bottom: 15px;
-}
-
-.mini-games div {
-    height: 35px;
-    flex: 1;
-    display: grid;
-    place-items: center;
-    background: #302653;
-    border-radius: 8px;
-    color: var(--purple-light);
-}
-
-/* =========================================
-   COMMON SECTION
-========================================= */
-
-.case-section {
-    padding: 95px 0;
-    border-bottom: 1px solid var(--border);
-}
-
-.section-label {
-    margin-bottom: 18px;
-}
-
-.case-section > h2,
-.thank-you h2 {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-size: clamp(38px, 5vw, 58px);
-    line-height: 1;
-    font-weight: 700;
-    letter-spacing: -0.5px;
-}
-
-.section-description {
-    max-width: 650px;
-    margin-top: 18px;
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.9;
-}
-
-/* =========================================
-   PROBLEM FLOW
-========================================= */
-
-.problem-flow {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr) 35px 1.1fr;
-    align-items: center;
-    gap: 10px;
-    margin-top: 45px;
-}
-
-.flow-card,
-.flow-result {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 13px;
-    min-height: 100px;
-    padding: 18px 14px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 12px;
-}
-
-.flow-card span,
-.flow-result span {
-    font-family: 'DM Mono', monospace;
-    font-size: 9px;
-    color: var(--purple-light);
-}
-
-.flow-card strong {
-    font-size: 12px;
-}
-
-.flow-arrow {
-    font-size: 27px;
-    color: var(--yellow);
-    text-align: center;
-}
-
-.flow-result {
-    background: linear-gradient(120deg, #7045f5, #4c2bbd);
-    border: none;
-}
-
-.flow-result span {
-    color: #ded3ff;
-}
-
-.flow-result strong {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-size: 27px;
-}
-
-.highlight-banner {
-    margin-top: 16px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 22px;
-    color: #d4d0df;
-    font-size: 13px;
-}
-
-.bullet-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 17px 35px;
-    margin-top: 28px;
-}
-
-.bullet-grid p {
-    color: var(--muted);
-    font-size: 12px;
-    line-height: 1.7;
-}
-
-/* =========================================
-   FEATURE ROWS
-========================================= */
-
-.feature-list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-top: 35px;
-}
-
-.feature-row {
-    display: grid;
-    grid-template-columns: 45px 1fr 1.2fr 110px;
     align-items: center;
     gap: 20px;
-    padding: 20px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 13px;
-    transition: 0.3s;
-}
-
-.feature-row:hover,
-.community-card:hover,
-.learning-card:hover {
-    border-color: rgba(112,69,245,0.6);
-    transform: translateY(-3px);
-}
-
-.feature-number {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-size: 22px;
-    color: var(--purple-light);
-}
-
-.feature-problem strong,
-.feature-solution strong {
-    font-size: 13px;
-}
-
-.feature-problem p,
-.feature-solution p {
+    padding: 14px 32px;
+    border-bottom: 1px solid var(--line);
     color: var(--muted);
-    font-size: 10px;
-    line-height: 1.7;
-    margin-top: 7px;
 }
 
-.feature-solution > span {
-    display: block;
-    font-family: 'DM Mono', monospace;
-    font-size: 8px;
-    color: var(--yellow);
-    margin-bottom: 8px;
+.bar a {
+    transition: color 0.25s ease;
 }
 
-.feature-preview {
-    display: flex;
-    justify-content: center;
+.bar a:hover {
+    color: var(--gold) !important;
 }
 
-.preview-pill {
-    padding: 8px 13px;
-    border-radius: 20px;
-    background: rgba(112,69,245,0.2);
-    color: var(--purple-light);
-    font-size: 9px;
+.bar.end {
+    border: 0;
+    border-top: 1px solid var(--line);
 }
 
-/* =========================================
-   COLOR PALETTE
-========================================= */
 
-.color-palette {
+/* 06. GRID SYSTEM */
+
+.grid {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    gap: 15px;
-    margin-top: 40px;
+    gap: 16px;
 }
 
-.color-box {
-    height: 85px;
-    border-radius: 12px;
-    margin-bottom: 13px;
-    border: 1px solid var(--border);
+.g2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.color-dark { background: #08070d; }
-.color-surface { background: #171622; }
-.color-purple { background: #7045f5; }
-.color-lavender { background: #a78bfa; }
-.color-yellow { background: #f4cb82; }
-.color-white { background: #f5f4f8; }
+.g3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 
-.color-item strong {
-    display: block;
-    font-size: 11px;
+.g5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.g6 {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.card {
+    min-width: 0;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 24px;
+    transition:
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.card:hover {
+    border-color: #49416c;
+}
+
+
+/* 07. ROW LAYOUT */
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+
+/* 08. HERO SECTION */
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 600px) minmax(0, 1fr);
+    align-items: center;
+    gap: 30px;
+    min-height: 766px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    min-width: 0;
+}
+
+.hero h1 {
+    margin: 22px 0;
+}
+
+.hero h3.big {
+    font-family: var(--font-body);
+    font-weight: 800;
+    letter-spacing: -0.7px;
+}
+
+.meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+    margin-top: 28px;
+    font-weight: 700;
+}
+
+.meta > div {
+    min-width: 0;
+}
+
+.meta .label {
     margin-bottom: 5px;
 }
 
-.color-item span {
-    font-family: 'DM Mono', monospace;
-    font-size: 9px;
-    color: var(--muted);
+
+/* 09. HERO PHONE MOCKUPS */
+
+.phones {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    height: 480px;
+    margin: 0 auto;
 }
 
-/* =========================================
-   DESIGN COMPONENTS
-========================================= */
-
-.design-components {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr 1fr;
-    gap: 16px;
-    margin-top: 40px;
+.phone {
+    position: absolute;
+    width: 256px;
+    background: var(--dark);
+    border: 1px solid #3a3560;
+    border-radius: 24px;
+    padding: 14px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
 }
 
-.component-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
+.phone.left {
+    width: 170px;
+    height: 300px;
+    left: 10px;
+    top: 110px;
+    transform: rotate(-6deg);
+    text-align: center;
+    z-index: 1;
+}
+
+.phone.right {
+    width: 170px;
+    right: 0;
+    top: 100px;
+    transform: rotate(7deg);
+    z-index: 1;
+}
+
+.phone.main {
+    width: 256px;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.phone h3 {
+    margin-bottom: 8px;
+}
+
+.phone .item {
+    font-size: 12px;
+}
+
+.phone .btn {
+    font-size: 11px;
+    padding: 8px 12px;
+}
+
+.logo {
+    width: 56px;
+    height: 56px;
+    margin: 30px auto 16px;
     border-radius: 14px;
-    padding: 24px;
-    min-height: 220px;
+    background: linear-gradient(135deg, var(--bright), var(--violet));
+    display: grid;
+    place-items: center;
+    color: white;
+    box-shadow: 0 8px 30px rgba(123, 87, 246, 0.3);
 }
 
-.component-label {
+.logo .material-symbols-outlined {
+    font-size: 30px;
+}
+
+
+/* 10. IMAGE STYLING — images_case */
+
+.game-art {
     display: block;
-    font-family: 'DM Mono', monospace;
-    font-size: 8px;
-    letter-spacing: 1px;
-    color: var(--purple-light);
-    margin-bottom: 16px;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    margin: 12px 0;
+    background: var(--dark);
 }
 
-.component-card h3 {
-    font-size: 16px;
-    margin-bottom: 13px;
+.phone .game-art {
+    height: 95px;
+    margin: 8px 0;
+    border-radius: 9px;
 }
 
-.component-card p {
+.screen .game-art {
+    height: 135px;
+}
+
+.mini .game-art {
+    height: 85px;
+}
+
+.item .game-art {
+    width: 100%;
+}
+
+
+/* 11. REUSABLE APP COMPONENTS */
+
+.item {
+    background: var(--card);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(110deg, var(--violet), var(--bright));
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 40px;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: 800;
+    margin-top: 10px;
+    cursor: pointer;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(100, 59, 220, 0.35);
+}
+
+.btn.ghost {
+    background: var(--dark);
+    border: 1px solid var(--line);
+    color: var(--text);
+}
+
+.chips {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+    margin: 10px 0;
+}
+
+.chips span {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    padding: 5px 12px;
     font-size: 11px;
     color: var(--muted);
-    line-height: 1.7;
 }
 
-.component-stat {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 25px;
-}
-
-.component-stat span {
-    font-family: 'DM Mono', monospace;
-    font-size: 8px;
-    color: var(--muted);
-}
-
-.component-stat strong {
-    color: var(--purple-light);
-    font-size: 24px;
-}
-
-.button-samples {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.sample-primary,
-.sample-secondary {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    padding: 11px 20px;
-    border-radius: 25px;
-    font-size: 10px;
-    transition: 0.3s;
-}
-
-.sample-primary {
+.chips .on {
+    background: var(--violet);
+    border-color: var(--violet);
     color: white;
-    background: var(--purple);
 }
 
-.sample-primary:hover {
-    background: #8c68ff;
-    box-shadow: 0 5px 25px rgba(112,69,245,0.3);
+.progress {
+    width: 100%;
+    height: 6px;
+    border-radius: 10px;
+    margin: 10px 0;
+    background: linear-gradient(
+        90deg,
+        var(--bright) 64%,
+        var(--dark) 64%
+    );
 }
 
-.sample-secondary {
-    color: white;
-    background: #22202d;
-    border: 1px solid var(--border);
-}
-
-.circle-samples {
-    display: flex;
-    gap: 15px;
-    margin-top: 18px;
-}
-
-.circle-samples span {
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    background: #292438;
-    border: 1px solid var(--purple);
-}
-
-.fake-input {
-    background: #0e0d15;
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    padding: 11px;
-    margin-bottom: 10px;
-    font-size: 10px;
+.input {
+    width: 100%;
+    background: var(--dark);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 11px 14px;
     color: var(--muted);
-}
-
-.toggle-line {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 15px;
-    font-size: 10px;
+    margin: 7px 0 14px;
+    font-size: 12px;
 }
 
 .toggle {
-    width: 35px;
-    height: 19px;
+    width: 44px;
+    height: 24px;
+    flex-shrink: 0;
     border-radius: 20px;
-    background: var(--purple);
+    background: var(--bright);
+    border: 3px solid var(--bright);
     position: relative;
 }
 
 .toggle::after {
     content: "";
     position: absolute;
-    right: 3px;
-    top: 3px;
-    width: 13px;
-    height: 13px;
-    background: white;
+    right: 0;
+    top: 0;
+    width: 18px;
+    height: 18px;
     border-radius: 50%;
+    background: white;
 }
 
-/* =========================================
-   BOTTOM NAVIGATION PREVIEW
-========================================= */
 
-.navigation-preview {
-    display: flex;
-    justify-content: space-around;
-    gap: 10px;
-    margin-top: 16px;
-    padding: 24px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 13px;
-}
+/* 12. PROBLEM STATEMENT */
 
-.navigation-preview span {
-    color: var(--muted);
-    font-family: 'DM Mono', monospace;
-    font-size: 9px;
-}
-
-.navigation-preview span:first-child {
-    color: var(--purple-light);
-}
-
-/* =========================================
-   DISCOVERY CARDS
-========================================= */
-
-.discovery-grid {
+.places {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 15px;
-    margin-top: 40px;
-}
-
-.discovery-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 13px;
-    padding: 12px;
-    transition: 0.3s;
-}
-
-.discovery-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--purple);
-}
-
-.game-art {
-    height: 155px;
-    border-radius: 9px;
-    margin-bottom: 17px;
-    padding: 13px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    overflow: hidden;
-    position: relative;
-}
-
-.game-art span {
-    font-family: 'DM Mono', monospace;
-    font-size: 8px;
-}
-
-.game-art strong {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-size: 26px;
-    line-height: 0.9;
-}
-
-.game-art-one {
-    background: linear-gradient(140deg, #5936bb, #151025);
-}
-
-.game-art-two {
-    background: linear-gradient(140deg, #24214a, #12101d);
-}
-
-.game-art-three {
-    background: linear-gradient(140deg, #a15c3c, #302039);
-}
-
-.game-art-four {
-    background: linear-gradient(140deg, #342c78, #131021);
-}
-
-.game-art-five {
-    background: linear-gradient(140deg, #22605c, #101b2d);
-}
-
-.discovery-card h3 {
-    font-size: 12px;
-    margin-bottom: 9px;
-}
-
-.discovery-card p {
-    font-size: 10px;
-    color: var(--muted);
-    line-height: 1.7;
-    margin-bottom: 13px;
-}
-
-.discovery-card .sample-primary {
-    width: 100%;
-    font-size: 9px;
-}
-
-/* =========================================
-   COMMUNITY
-========================================= */
-
-.community-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    margin-top: 40px;
-}
-
-.community-card {
-    padding: 23px;
-    border-radius: 13px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    transition: 0.3s;
-}
-
-.community-card > span,
-.learning-card > span {
-    font-family: 'DM Mono', monospace;
-    color: var(--purple-light);
-    font-size: 10px;
-}
-
-.community-card h3 {
-    font-size: 14px;
-    margin: 15px 0 9px;
-}
-
-.community-card p {
-    color: var(--muted);
-    font-size: 11px;
-    line-height: 1.8;
-}
-
-/* =========================================
-   LEARNINGS
-========================================= */
-
-.learning-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr))
+        50px
+        minmax(180px, 1.5fr);
+    gap: 12px;
+    align-items: center;
     margin-top: 35px;
 }
 
-.learning-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    padding: 23px;
-    border-radius: 13px;
-    transition: 0.3s;
-}
-
-.learning-card h3 {
-    font-size: 14px;
-    margin: 15px 0 10px;
-}
-
-.learning-card p {
-    font-size: 11px;
-    color: var(--muted);
-    line-height: 1.8;
-}
-
-.reflection-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-    margin-top: 15px;
-}
-
-.reflection-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 13px;
-    padding: 25px;
-}
-
-.reflection-card h3 {
-    font-size: 15px;
-    margin-bottom: 17px;
-}
-
-.reflection-card p {
-    color: var(--muted);
-    font-size: 11px;
-    line-height: 1.8;
-}
-
-.tag-list {
+.places .card {
+    min-height: 128px;
     display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 17px;
+    line-height: 1.4;
+    padding: 18px;
 }
 
-.tag-list span {
-    padding: 8px 11px;
-    border-radius: 20px;
-    background: #262337;
-    color: #d5caff;
-    font-size: 9px;
+.places .card.one {
+    background: linear-gradient(135deg, var(--violet), #4425a8);
+    border-color: var(--violet);
 }
 
-/* =========================================
-   THANK YOU
-========================================= */
-
-.thank-you {
-    padding: 110px 0;
+.places .arrow {
+    font-size: 38px;
+    color: var(--gold);
     text-align: center;
 }
 
-.thank-you h2 {
-    font-size: clamp(55px, 8vw, 85px);
-    margin: 15px 0;
+.question {
+    margin: 48px 0;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
 }
 
-.thank-you p {
+.question .label {
+    min-width: 120px;
+}
+
+.question h3 {
+    max-width: 800px;
+    font-size: 21px;
+    line-height: 1.6;
+}
+
+.goals {
+    grid-auto-flow: column;
+    grid-template-rows: repeat(4, auto);
+    gap: 18px 32px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.goals div {
+    line-height: 1.7;
+}
+
+.goals b {
+    color: var(--soft);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    margin-right: 12px;
+}
+
+
+/* 13. PAIN POINTS */
+
+.pain {
+    display: grid;
+    grid-template-columns:
+        40px
+        minmax(0, 1fr)
+        minmax(0, 1.4fr)
+        245px;
+    gap: 18px;
+    align-items: center;
+    padding: 22px;
+    margin: 18px 0;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    transition: border-color 0.3s ease;
+}
+
+.pain:hover {
+    border-color: var(--soft);
+}
+
+.pain h3 {
+    margin-bottom: 8px;
+}
+
+.pain p {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.pain .label {
+    margin-bottom: 8px;
+}
+
+.num {
+    color: var(--soft);
+    font-family: var(--font-mono);
+    font-size: 16px;
+    font-weight: 700;
+    align-self: start;
+}
+
+.mini {
+    min-width: 0;
+    background: var(--dark);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px;
+    overflow: hidden;
+}
+
+
+/* 14. STYLE GUIDE */
+
+.sub {
+    margin: 36px 0 16px;
+}
+
+.swatch {
+    min-width: 0;
+}
+
+.swatch i {
+    display: flex;
+    align-items: flex-end;
+    height: 110px;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    margin-bottom: 18px;
+    padding: 12px;
+    color: rgba(255, 255, 255, 0.8);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.swatch h3 {
+    margin-bottom: 5px;
+}
+
+.swatch p {
+    font-size: 12px;
+}
+
+.type > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid var(--line);
+    padding: 16px 0;
+}
+
+.type > div:last-child {
+    border-bottom: 0;
+}
+
+.sizes {
+    display: flex;
+    align-items: flex-end;
+    gap: 24px;
+    margin: 24px 0 35px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.sizes > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.sizes i {
+    display: block;
+    background: var(--bright);
+    border-radius: 30%;
+}
+
+.radius {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--line);
+    padding-top: 25px;
+}
+
+.radius i {
+    display: block;
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 10px;
+    border: 1px solid var(--soft);
+}
+
+.radius p {
+    font-size: 11px;
+}
+
+label {
     color: var(--muted);
     font-size: 12px;
 }
 
-.thank-you p strong {
-    color: var(--white);
+
+/* 15. SCREEN PREVIEWS */
+
+.screen {
+    min-width: 0;
+    background: var(--dark);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 16px;
+    min-height: 310px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
 }
 
-.thank-you-links {
-    display: flex;
+.screen h3 {
+    margin-bottom: 10px;
+}
+
+.screen .btn {
+    margin-top: auto;
+}
+
+figure {
+    min-width: 0;
+}
+
+figcaption {
+    text-align: center;
+    color: var(--muted);
+    padding-top: 14px;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+figcaption b {
+    display: block;
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 5px;
+}
+
+.two {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+
+/* 16. LEARNINGS */
+
+#learnings .card {
+    height: 100%;
+}
+
+#learnings .card p {
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+#learnings ul {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+#learnings li {
+    padding-left: 4px;
+}
+
+#learnings li::marker {
+    color: var(--soft);
+}
+
+
+/* 17. THANK YOU */
+
+.thanks {
+    text-align: center;
+    padding: 120px 0;
+    border-bottom: 0;
+}
+
+.thanks h2 {
+    font-size: clamp(70px, 10vw, 110px);
+    margin: 20px 0;
+}
+
+.thanks p {
+    font-size: 14px;
+}
+
+.thanks .chips {
     justify-content: center;
     gap: 12px;
-    margin-top: 25px;
+    margin-top: 24px;
 }
 
-.thank-you-links a {
-    font-size: 10px;
+.thanks .chips span {
+    padding: 8px 18px;
 }
 
-/* =========================================
-   FOOTER
-========================================= */
-
-.case-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 25px 5%;
-    border-top: 1px solid var(--border);
-    font-family: 'DM Mono', monospace;
-    font-size: 9px;
-    color: var(--muted);
+.thanks .btn {
+    display: inline-block;
+    width: auto;
+    padding: 12px 25px;
 }
 
-.case-footer a {
-    color: var(--white);
+
+/* 18. INTERACTION AND ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 2px solid var(--soft);
+    outline-offset: 4px;
 }
 
-/* =========================================
-   RESPONSIVE DESIGN
-========================================= */
+.card,
+.pain,
+.screen {
+    -webkit-tap-highlight-color: transparent;
+}
 
-@media (max-width: 900px) {
 
-    .hero-section {
+/* 19. TABLET RESPONSIVENESS */
+
+@media (max-width: 1100px) {
+
+    .hero {
         grid-template-columns: 1fr;
+        gap: 65px;
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .hero-content {
+        max-width: 720px;
+    }
+
+    .phones {
+        max-width: 560px;
+        width: 100%;
+    }
+
+    .places {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .places .arrow {
+        display: none;
+    }
+
+    .places .card.one {
+        grid-column: 1 / -1;
+    }
+
+    .pain {
+        grid-template-columns:
+            35px
+            minmax(0, 1fr)
+            minmax(0, 1.3fr);
+    }
+
+    .pain .mini {
+        grid-column: 2 / -1;
+    }
+
+}
+
+
+/* 20. MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .wrap {
+        padding: 0 18px;
+    }
+
+    section {
         padding: 70px 0;
     }
 
-    .hero-visual {
-        margin-top: 20px;
+    .bar {
+        padding: 13px 18px;
+        gap: 12px;
+        flex-wrap: wrap;
+        font-size: 11px;
     }
 
-    .problem-flow {
-        grid-template-columns: repeat(2, 1fr);
+    .bar .mono {
+        font-size: 9px;
     }
 
-    .flow-arrow {
-        display: none;
+    .bar.end {
+        justify-content: center;
     }
 
-    .flow-result {
-        grid-column: span 2;
+    h1 {
+        font-size: clamp(60px, 15vw, 84px);
     }
 
-    .discovery-grid {
-        grid-template-columns: repeat(3, 1fr);
+    h2 {
+        font-size: clamp(40px, 10vw, 52px);
     }
 
-    .design-components {
-        grid-template-columns: 1fr 1fr;
+    h3 {
+        font-size: 16px;
     }
 
-    .design-components .welcome-card {
-        grid-column: span 2;
+    .lead {
+        font-size: 14px;
     }
 
-    .feature-row {
-        grid-template-columns: 35px 1fr 1fr;
+    .hero {
+        min-height: auto;
+        padding-top: 65px;
+        padding-bottom: 60px;
+        gap: 35px;
     }
 
-    .feature-preview {
-        display: none;
+    .meta {
+        gap: 18px;
     }
 
-    .color-palette {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-
-    .case-container {
-        width: 90%;
-    }
-
-    .case-nav {
-        height: 55px;
-    }
-
-    .case-nav nav {
-        display: none;
-    }
-
-    .nav-date {
-        font-size: 8px;
-    }
-
-    .hero-section {
-        padding: 60px 0;
-    }
-
-    .hero-content h1 {
-        font-size: 65px;
-    }
-
-    .hero-content > p {
-        font-size: 12px;
-    }
-
-    .hero-visual {
-        height: 330px;
+    .phones {
+        width: 100%;
+        max-width: 460px;
+        height: 410px;
         transform: scale(0.85);
+        transform-origin: top center;
+        margin-bottom: -60px;
     }
 
-    .project-details {
-        gap: 22px;
+    .phone.main {
+        width: 235px;
     }
 
-    .case-section {
-        padding: 65px 0;
+    .phone.left,
+    .phone.right {
+        width: 145px;
     }
 
-    .case-section > h2 {
-        font-size: 38px;
+    .phone.left {
+        left: 0;
     }
 
-    .section-description {
-        font-size: 12px;
+    .phone.right {
+        right: 0;
     }
 
-    .problem-flow {
-        grid-template-columns: 1fr 1fr;
-        gap: 9px;
+    .game-art {
+        height: 170px;
     }
 
-    .flow-card {
-        min-height: 90px;
+    .phone .game-art {
+        height: 85px;
     }
 
-    .bullet-grid {
+    .screen .game-art {
+        height: 135px;
+    }
+
+    .places {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .places .card {
+        min-height: 115px;
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    .question {
+        flex-direction: column;
+        gap: 10px;
+        margin: 35px 0;
+    }
+
+    .question h3 {
+        font-size: 17px;
+    }
+
+    .goals {
+        grid-auto-flow: row;
+        grid-template-rows: none;
         grid-template-columns: 1fr;
+        gap: 14px;
     }
 
-    .feature-row {
-        grid-template-columns: 30px 1fr;
+    .pain {
+        grid-template-columns: 30px minmax(0, 1fr);
         gap: 12px;
         padding: 16px;
     }
 
-    .feature-solution {
+    .pain > div:nth-child(3),
+    .pain .mini {
         grid-column: 2;
-        border-top: 1px solid var(--border);
-        padding-top: 13px;
     }
 
-    .color-palette {
-        grid-template-columns: repeat(2, 1fr);
+    .pain .mini {
+        width: 100%;
     }
 
-    .color-box {
-        height: 65px;
-    }
-
-    .design-components {
+    .g2,
+    .g3,
+    .g5,
+    .g6 {
         grid-template-columns: 1fr;
     }
 
-    .design-components .welcome-card {
-        grid-column: auto;
+    .type > div {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
     }
 
-    .navigation-preview {
-        flex-wrap: wrap;
-        padding: 18px;
+    .sizes {
+        gap: 18px;
     }
 
-    .navigation-preview span {
-        width: 28%;
-        text-align: center;
-        padding: 7px 0;
+    .screen {
+        min-height: 280px;
     }
 
-    .discovery-grid {
-        grid-template-columns: repeat(2, 1fr);
+    .thanks {
+        padding: 85px 0;
     }
 
-    .game-art {
-        height: 135px;
+}
+
+
+/* 21. SMALL MOBILE DEVICES */
+
+@media (max-width: 420px) {
+
+    .wrap {
+        padding: 0 14px;
     }
 
-    .community-grid,
-    .learning-grid {
+    .bar {
+        padding: 12px 14px;
+    }
+
+    .bar > div {
+        width: 100%;
+    }
+
+    .meta {
         grid-template-columns: 1fr 1fr;
     }
 
-    .reflection-grid {
-        grid-template-columns: 1fr;
+    .phones {
+        transform: scale(0.72);
+        transform-origin: top center;
+        width: 135%;
+        margin-left: -17.5%;
+        margin-bottom: -110px;
     }
 
-    .thank-you {
-        padding: 80px 0;
+    .places {
+        grid-template-columns: 1fr 1fr;
     }
 
-    .thank-you-links {
-        flex-wrap: wrap;
+    .places .card {
+        min-height: 105px;
     }
 
-    .case-footer {
-        flex-wrap: wrap;
-        gap: 15px;
-        font-size: 8px;
+    .radius {
+        justify-content: center;
     }
+
+    .card {
+        padding: 18px;
+    }
+
 }
 
-@media (max-width: 380px) {
 
-    .discovery-grid,
-    .community-grid,
-    .learning-grid {
-        grid-template-columns: 1fr;
+/* 22. REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
     }
 
-    .hero-content h1 {
-        font-size: 55px;
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 
-    .device {
-        width: 150px;
-        height: 300px;
-    }
 }
